@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Section</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: radial-gradient(circle at top left, #0d0d1a, #090914 80%);
+        color: #fff;
+      }
+
+      /* === Contact Section === */
+      .contact-section {
+        max-width: 850px; /* reduced width */
+        margin: auto;
+        padding: 4rem 1rem;
+      }
+
+      .contact-section h2 {
+        font-size: 2rem;
+        text-align: center;
+        color: #9c7bff;
+        margin-bottom: 0.5rem;
+      }
+      .contact-section p {
+        text-align: center;
+        color: #aaa;
+        margin-bottom: 3rem;
+        font-size: 0.95rem;
+      }
+
+      .contact-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+
+      /* === Left Info === */
+      .contact-info h3 {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+      }
+      .contact-info p {
+        color: #888;
+        margin-bottom: 1.5rem;
+        font-size: 0.9rem;
+        line-height: 1.5;
+      }
+
+      .info-box {
+        background: #181828; /* softer dark */
+        padding: 1rem;
+        border-radius: 0.7rem;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      }
+      .info-box .icon {
+        width: 40px;
+        height: 40px;
+        background: #6a4df5;
+        border-radius: 0.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+        color: #fff;
+      }
+      .info-box .text {
+        font-size: 0.85rem;
+        color: #ccc;
+      }
+      .info-box .text strong {
+        display: block;
+        margin-bottom: 0.2rem;
+        color: #fff;
+      }
+
+      .social {
+        margin-top: 1.5rem;
+      }
+      .social p {
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+        color: #fff;
+        font-size: 0.9rem;
+      }
+      .social-links {
+        display: flex;
+        gap: 0.7rem;
+      }
+      .social-links a {
+        width: 32px;
+        height: 32px;
+        background: #252543;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 0.8rem;
+        transition: 0.3s;
+        text-decoration: none;
+      }
+      .social-links a:hover {
+        background: #6a4df5;
+      }
+
+      /* === Right Form === */
+      .form-section {
+        background: #181828; /* softer dark like left side */
+        padding: 1.5rem;
+        border-radius: 0.7rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      }
+      .form-section input,
+      .form-section textarea {
+        width: 100%;
+        padding: 0.75rem;
+        margin-bottom: 0.8rem;
+        border: none;
+        border-radius: 0.5rem;
+        background: #252543;
+        color: #fff;
+        font-size: 0.85rem;
+      }
+      .form-section input::placeholder,
+      .form-section textarea::placeholder {
+        color: #777;
+      }
+      .form-section button {
+        width: 100%;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 999px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        background: linear-gradient(90deg, #7b68ee, #6a5acd);
+        color: #fff;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .form-section button:hover {
+        opacity: 0.9;
+      }
+
+      /* === Responsive === */
+      @media (max-width: 900px) {
+        .contact-container {
+          grid-template-columns: 1fr;
+        }
+        .form-section {
+          margin-top: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="contact-section">
+      <h2>Get In Touch</h2>
+      <p>Have a project in mind? Let’s create something amazing together.</p>
+
+      <div class="contact-container">
+        <!-- Left Side -->
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>
+            We’re here to help bring your vision to life. Whether you need a
+            stunning gallery, a complete website redesign, or custom development
+            work, we’d love to hear from you.
+          </p>
+
+          <div class="info-box">
+            <div class="icon"><i class="fas fa-envelope"></i></div>
+            <div class="text">
+              <strong>Email</strong>
+              hello@3dcoverflow.com
+            </div>
+          </div>
+
+          <div class="info-box">
+            <div class="icon"><i class="fas fa-phone"></i></div>
+            <div class="text">
+              <strong>Phone</strong>
+              +1 (555) 123-4567
+            </div>
+          </div>
+
+          <div class="info-box">
+            <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="text">
+              <strong>Address</strong>
+              123 Design Street, San Francisco, CA 94102
+            </div>
+          </div>
+
+          <div class="info-box">
+            <div class="icon"><i class="fas fa-clock"></i></div>
+            <div class="text">
+              <strong>Business Hours</strong>
+              Mon - Fri: 9:00 AM - 6:00 PM PST
+            </div>
+          </div>
+
+          <div class="social">
+            <p>Follow Us</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side (Form) -->
+        <div class="form-section">
+          <form action="https://formspree.io/f/xldwgrqq" method="POST">
+            <input type="hidden" name="_redirect" value="form.html" />
+
+            <input type="text" name="name" placeholder="Your Name*" required />
+            <input
+              type="tel"
+              name="phone"
+              placeholder="Phone Number*"
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Your Email*"
+              required
+            />
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Write Your Message Here"
+              required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
